@@ -51,6 +51,32 @@ const G = {
     '..mmmmmmmmmmmm..', '................', '................', '................'],
 };
 
+
+// Extra 16x16 recipe icons (recipe cards).
+const R = {
+  egg: [
+    '................', '................', '......tttt......', '.....tttttm.....', '....tttttttm....', '....ttttttttm...',
+    '...tttaaaatttm..', '...ttaaaaaattm..', '...ttaaaaaattm..', '...tttaaaatttm..', '...ttttttttttm..', '....ttttttttm...',
+    '.....ttttttm....', '......mmmm......', '................', '................'],
+  burger: [
+    '................', '................', '................', '....aaaaaaaa....', '...aatataataa...', '..aaaaaaaaaaaa..',
+    '..aaaaaaaaaaaa..', '..rrrrrrrrrrrr..', '..tatatatatata..', '..pppppppppppp..', '..pbpbpbpbpbpp..', '..pppppppppppp..',
+    '..aaaaaaaaaaaa..', '...aaaaaaaaaa...', '................', '................'],
+  pizza: [
+    '................', '................', '..aaaaaaaaaaaa..', '..attttttttttta.', '...tttrttttrt...', '...ttttttttttt...'.slice(0, 16),
+    '....ttrtttttt...', '....tttttrtt....', '.....trttttt....', '.....ttttrt.....', '......tttt......', '......trtt......',
+    '.......tt.......', '.......t........', '................', '................'],
+  bowl: [
+    '................', '................', '................', '.....tttttt.....', '...tttttttttt...', '..taattaatttat..',
+    '.mmmmmmmmmmmmmm.', '.mttttttttttttm.', '..mttttttttttm..', '..mttttttttttm..', '...mttttttttm...', '....mmmmmmmm....',
+    '.....mmmmmm.....', '................', '................', '................'],
+  sandwich: [
+    '................', '................', '................', '.......aaaa.....', '.....aattttaa...', '...aatttttttta..',
+    '..aattttttttta..', '..rrrrrrrrrrrr..', '..tttttttttttt..', '..aaaaaaaaaaaa..', '..attttttttttta.'.slice(0, 16), '..aaaaaaaaaaaa..',
+    '................', '................', '................', '................'],
+};
+Object.assign(G, R);
+
 function magnifier() {
   const p = new Pix(16, 16);
   p.ellipse(6, 6, 5, 5, 'm'); p.ellipse(6, 6, 4, 4, 't'); p.ellipse(6, 6, 3, 3, 'p');

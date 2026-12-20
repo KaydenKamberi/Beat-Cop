@@ -12,6 +12,7 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 | 3 | Streak | ✅ done |
 | 4 | Review Board and ranks | ✅ done |
 | 5 | Art | ✅ done |
+| 6 | Food | ✅ done |
 
 ## Decisions
 
@@ -49,6 +50,15 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 - **Blue light.** The PRD palette has no blue, so the patrol car's red-and-blue light alternates dark red and the palette's cold slate gray (`#5E626C`). Light cones are drawn by stepping pixels up the dark ramp (no new colors).
 - **Rookie** has no amber on the sprite (plain uniform, no badge); every higher rank has a badge glint.
 - **Gallery** of every sprite and icon: `tools/gallery.html` (screenshot in `screenshots/cp-5/gallery.png`).
+
+- **USDA food list.** The USDA FoodData Central download host (`fdc.nal.usda.gov`) is blocked by this build machine's network policy, so `data/foods.json` (166 foods, per 100 g: protein, kcal, carbs, fat, plus grams per cup and per piece where it makes sense) was built by `tools/make-foods.py` from standard USDA reference values typed in from memory of the SR Legacy/Foundation tables. Numbers are typical values and good for rough tracking, not lab-exact. If you want the real bulk file later, the script is the place to swap it in.
+- **Starting targets** come from Mifflin-St Jeor: 1,815 BMR × 1.55 + 300 = 3,112 → rounded to **3,100**; protein 0.75 × 157.6 = 118 → rounded to **120 g** (rounded to the nearest 5 g).
+- **Physical gaps.** The PRD leaves 2–2.5 lb/month unassigned; it counts as "On track." One Physical per calendar month — a second weigh-in in the same month replaces the first (no double adjustment). Calories never drop below maintenance (BMR × 1.55). A "Physical due" banner shows on Today in any month without a weigh-in.
+- **Checklist.** "Hit the protein goal" ticks itself when logged protein reaches the target; the other items (3 meals, water) are tapped.
+- **Open Food Facts** is called directly from the phone (search + barcode lookup). Per-serving numbers are used when the label has them, otherwise per 100 g. Tests mock the API, since the build machine can't reach it; the live API needs a real phone check (see TEST_GUIDE).
+- **Barcode scanning.** ZXing (`vendor/zxing.min.js`) is loaded only when you open the scanner. A typed-barcode box is always shown, and is the fallback when the camera is blocked or unavailable.
+- **Frozen meals.** Calories for the 4 starting items aren't in the PRD; I used approximate label values (≈430/400/390/560). Each item can be edited or rescanned.
+- **Custom recipes** take one ingredient per line ("1 lb chicken breast", "2 cups cooked rice", "1/2 cup shredded cheddar"); the parser matches the built-in list and My foods. Packaged items (Open Food Facts) can be added with the "+ Add a packaged food" button.
 
 ## Open problems
 

@@ -148,3 +148,4 @@ label.field > span { display: block; font: 8px var(--pixel); color: var(--muted)
 .cal-grid .today { outline: 2px solid var(--text); }
 .hidden { display: none !important; }
 #scanner video { width: 100%; border: 2px solid var(--border); background: #000; }
+.btn.x { font: 16px var(--body); min-width: 40px; }
