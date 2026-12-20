@@ -1,10 +1,24 @@
 // Service worker: cache-first app shell so Beat Cop works offline.
-const VERSION = 'beatcop-v1';
+const VERSION = 'beatcop-6e1a293dd6';
 const SHELL = [
-  './', 'index.html', 'manifest.webmanifest', 'css/style.css',
+  './',
+  'index.html',
+  'manifest.webmanifest',
+  'css/style.css',
   'fonts/press-start-2p-latin-400-normal.woff2',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
-  'js/app.js', 'js/art/palette.js', 'js/art/pixel.js', 'js/art/icons.js',
+  'icons/apple-touch-icon.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'js/app.js',
+  'js/art/icons.js',
+  'js/art/palette.js',
+  'js/art/pixel.js',
+  'js/logic/dates.js',
+  'js/logic/schedule.js',
+  'js/logic/store.js',
+  'js/ui/dom.js',
+  'js/ui/settings.js',
+  'vendor/zxing.min.js',
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

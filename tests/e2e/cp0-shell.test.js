@@ -58,3 +58,9 @@ test('palette, pixel font and five tabs switch screens', async () => {
   await shot(page, 0, 'shell');
   assert.deepEqual(page.errors, []);
 });
+
+test('service worker pre-caches every app script', () => {
+  const sw = fs.readFileSync('sw.js', 'utf8');
+  const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(d + '/' + e.name) : [d + '/' + e.name]);
+  for (const f of walk('js')) assert.ok(sw.includes(`'${f}'`), f + ' not cached — run node tools/update-sw.mjs');
+});

@@ -1,6 +1,19 @@
 import { icon } from './art/icons.js';
 import { toCanvas } from './art/pixel.js';
+import { h } from './ui/dom.js';
+import { load, save, KEY } from './logic/store.js';
+import { setToday } from './logic/dates.js';
+import * as settings from './ui/settings.js';
 
+// ?today=YYYY-MM-DD pretends it is that date (used by tests).
+const q = new URLSearchParams(location.search);
+if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('today') || '')) setToday(q.get('today'));
+
+const placeholder = name => ({ render(el) { el.append(h('h1', {}, name), h('div', { class: 'card' }, h('p', {}, 'Case file under construction.'))); } });
+const SCREENS = {
+  today: placeholder('Today'), caseroom: placeholder('Case Room'), food: placeholder('Food'),
+  progress: placeholder('Progress'), settings,
+};
 const TABS = [
   { id: 'today', label: 'Today', icon: 'strength' },
   { id: 'caseroom', label: 'Case Room', icon: 'streak' },
@@ -10,26 +23,28 @@ const TABS = [
 ];
 const screenEl = document.getElementById('screen');
 const tabsEl = document.getElementById('tabs');
-let current = 'today';
+
+export const ctx = {
+  state: load(),
+  tab: 'today',
+  save() { save(this.state); },
+  replace(next) { this.state = next; this.save(); this.render(); },
+  go(tab, opts) { this.tab = tab; this.opts = opts || {}; this.render(); window.scrollTo(0, 0); },
+  render() {
+    if (screenEl._cleanup) { screenEl._cleanup(); screenEl._cleanup = null; }
+    tabsEl.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.tab === this.tab));
+    screenEl.innerHTML = ''; screenEl.dataset.screen = this.tab;
+    SCREENS[this.tab].render(screenEl, this, this.opts || {});
+  },
+};
+window.__beatcop = ctx; // handy for debugging and tests
 
 function renderTabs() {
-  tabsEl.innerHTML = '<div class="inner"></div>';
-  const inner = tabsEl.firstChild;
-  for (const t of TABS) {
-    const b = document.createElement('button');
-    b.dataset.tab = t.id; b.setAttribute('role', 'tab');
-    b.appendChild(toCanvas(icon(t.icon), 2));
-    b.append(t.label);
-    b.onclick = () => show(t.id);
-    inner.appendChild(b);
-  }
+  const inner = h('div', { class: 'inner' });
+  for (const t of TABS) inner.append(h('button', { 'data-tab': t.id, role: 'tab', onclick: () => ctx.go(t.id) }, toCanvas(icon(t.icon), 2), t.label));
+  tabsEl.innerHTML = ''; tabsEl.append(inner);
 }
-export function show(id) {
-  current = id;
-  tabsEl.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
-  const t = TABS.find(x => x.id === id);
-  screenEl.innerHTML = `<h1>${t.label}</h1><div class="card"><p>Case file under construction.</p></div>`;
-  screenEl.dataset.screen = id;
-}
-renderTabs(); show(current);
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+renderTabs(); ctx.render();
+// Another tab/window changed data: reload state.
+window.addEventListener('storage', e => { if (e.key === KEY) { ctx.state = load(); ctx.render(); } });
+if ('serviceWorker' in navigator && !q.has('nosw')) navigator.serviceWorker.register('sw.js').catch(() => {});
