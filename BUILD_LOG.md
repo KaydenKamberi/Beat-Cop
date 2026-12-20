@@ -52,11 +52,11 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 - **Rookie** has no amber on the sprite (plain uniform, no badge); every higher rank has a badge glint.
 - **Gallery** of every sprite and icon: `tools/gallery.html` (screenshot in `screenshots/cp-5/gallery.png`).
 
-- **USDA food list.** The USDA FoodData Central download host (`fdc.nal.usda.gov`) is blocked by this build machine's network policy, so `data/foods.json` (166 foods, per 100 g: protein, kcal, carbs, fat, plus grams per cup and per piece where it makes sense) was built by `tools/make-foods.py` from standard USDA reference values typed in from memory of the SR Legacy/Foundation tables. Numbers are typical values and good for rough tracking, not lab-exact. If you want the real bulk file later, the script is the place to swap it in.
+- **USDA food list.** `data/foods.json` has 166 foods. The USDA host was blocked at first, so `tools/make-foods.py` made a typed list (names, categories, grams per cup/piece). After the network was opened, `tools/usda-build.py` downloaded the official **FoodData Central SR Legacy CSV** (`FoodData_Central_sr_legacy_food_csv_2018-04.zip`, no key) and replaced the protein/kcal/carbs/fat of **148 foods** with the USDA values (each carries its `fdc` id and USDA description). The 18 left are branded/prepared items with no USDA entry (Fairlife, protein bars, microwave rice pouch, quesadilla, etc.) and keep typical label values (`usda: null`). To rebuild: download the zip, unzip, `python3 tools/usda-build.py <folder>`. Query list: `tools/usda-queries.py`.
 - **Starting targets** come from Mifflin-St Jeor: 1,815 BMR × 1.55 + 300 = 3,112 → rounded to **3,100**; protein 0.75 × 157.6 = 118 → rounded to **120 g** (rounded to the nearest 5 g).
 - **Physical gaps.** The PRD leaves 2–2.5 lb/month unassigned; it counts as "On track." One Physical per calendar month — a second weigh-in in the same month replaces the first (no double adjustment). Calories never drop below maintenance (BMR × 1.55). A "Physical due" banner shows on Today in any month without a weigh-in.
 - **Checklist.** "Hit the protein goal" ticks itself when logged protein reaches the target; the other items (3 meals, water) are tapped.
-- **Open Food Facts** is called directly from the phone (search + barcode lookup). Per-serving numbers are used when the label has them, otherwise per 100 g. Tests mock the API, since the build machine can't reach it; the live API needs a real phone check (see TEST_GUIDE).
+- **Open Food Facts** is called directly from the phone (search + barcode lookup). Per-serving numbers are used when the label has them, otherwise per 100 g. Browser tests mock the API so they don't depend on the internet; the live API was also checked by hand from the build machine (barcode lookup and a "fairlife protein shake" search both parsed correctly).
 - **Barcode scanning.** ZXing (`vendor/zxing.min.js`) is loaded only when you open the scanner. A typed-barcode box is always shown, and is the fallback when the camera is blocked or unavailable.
 - **Frozen meals.** Calories for the 4 starting items aren't in the PRD; I used approximate label values (≈430/400/390/560). Each item can be edited or rescanned.
 - **Custom recipes** take one ingredient per line ("1 lb chicken breast", "2 cups cooked rice", "1/2 cup shredded cheddar"); the parser matches the built-in list and My foods. Packaged items (Open Food Facts) can be added with the "+ Add a packaged food" button.
@@ -66,11 +66,11 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 
 ## Test totals (last run)
 
-- Unit: 67 passing (`npm test`)
+- Unit: 68 passing (`npm test`)
 - Browser (Chromium, 390×844): 39 passing (`npm run e2e`), screenshots in `screenshots/cp-0` … `cp-7`
 
 ## Open problems
 
 1. **GitHub Pages isn't turned on.** `https://kaydenkamberi.github.io/Beat-Cop/` returns 404. The code is on `main`, but this build machine can't change repository settings (the Pages API is blocked). Fix, once: GitHub → repo **Settings → Pages → Deploy from a branch → `main` / `(root)` → Save**. Tried: API call to read/enable Pages (refused by proxy). A workflow can't enable Pages with the default token either, so I didn't add one.
 2. **Tags not on GitHub.** `cp-0` … `cp-7` exist in the local clone only; the build machine's git proxy refuses tag pushes (3 attempts: `git push --tags`, pushing a single tag ref, creating the ref through the API). Publish them later from a normal machine with `git push origin --tags` if you want them.
-3. **Things only a real phone can prove:** the live Open Food Facts API (tests use a mock because the build machine can't reach it), the camera barcode scan (headless Chrome has no camera; the typed fallback is tested), Add to Home Screen, and the stamp sound on iOS. All are in `TEST_GUIDE.md`.
+3. **Things only a real phone can prove:** the camera barcode scan (headless Chrome has no camera; the typed fallback is tested), Add to Home Screen, and the stamp sound on iOS. All are in `TEST_GUIDE.md`.

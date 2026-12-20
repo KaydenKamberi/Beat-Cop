@@ -1,5 +1,5 @@
 {
-"source": "USDA FoodData Central reference values (per 100 g), typed in; see BUILD_LOG.md",
+"source": "USDA FoodData Central SR Legacy (April 2018 CSV download), per 100 g; items with usda=null use typical label values",
 "per": "100g",
 "foods": [
 {
@@ -8,11 +8,13 @@
 "cat": "Meat",
 "p": 31.0,
 "kcal": 165,
-"c": 0,
+"c": 0.0,
 "f": 3.6,
 "cup": 140,
 "piece": 172,
-"pieceName": "breast"
+"pieceName": "breast",
+"fdc": 171477,
+"usda": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
 },
 {
 "id": "f2",
@@ -20,22 +22,26 @@
 "cat": "Meat",
 "p": 22.5,
 "kcal": 120,
-"c": 0,
+"c": 0.0,
 "f": 2.6,
 "piece": 227,
-"pieceName": "breast"
+"pieceName": "breast",
+"fdc": 171077,
+"usda": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"
 },
 {
 "id": "f3",
 "name": "Chicken thigh, cooked (boneless, skinless)",
 "cat": "Meat",
-"p": 26.0,
-"kcal": 209,
-"c": 0,
-"f": 10.9,
+"p": 24.8,
+"kcal": 179,
+"c": 0.0,
+"f": 8.2,
 "cup": 140,
 "piece": 52,
-"pieceName": "thigh"
+"pieceName": "thigh",
+"fdc": 172388,
+"usda": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted"
 },
 {
 "id": "f4",
@@ -43,32 +49,38 @@
 "cat": "Meat",
 "p": 19.7,
 "kcal": 121,
-"c": 0,
+"c": 0.0,
 "f": 4.1,
 "piece": 70,
-"pieceName": "thigh"
+"pieceName": "thigh",
+"fdc": 173627,
+"usda": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw"
 },
 {
 "id": "f5",
 "name": "Chicken drumstick, cooked (with skin)",
 "cat": "Meat",
-"p": 27.0,
-"kcal": 216,
-"c": 0,
-"f": 11.2,
+"p": 23.4,
+"kcal": 191,
+"c": 0.0,
+"f": 10.2,
 "piece": 75,
-"pieceName": "drumstick"
+"pieceName": "drumstick",
+"fdc": 173612,
+"usda": "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted"
 },
 {
 "id": "f6",
 "name": "Chicken wings, cooked (with skin)",
 "cat": "Meat",
-"p": 27.0,
+"p": 23.8,
 "kcal": 254,
-"c": 0,
+"c": 0.0,
 "f": 16.9,
 "piece": 32,
-"pieceName": "wing"
+"pieceName": "wing",
+"fdc": 173630,
+"usda": "Chicken, broilers or fryers, wing, meat and skin, cooked, roasted"
 },
 {
 "id": "f7",
@@ -76,42 +88,50 @@
 "cat": "Meat",
 "p": 17.5,
 "kcal": 191,
-"c": 0,
-"f": 12.9,
+"c": 0.0,
+"f": 12.8,
 "piece": 45,
-"pieceName": "wing"
+"pieceName": "wing",
+"fdc": 172390,
+"usda": "Chicken, broilers or fryers, wing, meat and skin, raw"
 },
 {
 "id": "f8",
 "name": "Rotisserie chicken (meat and skin)",
 "cat": "Meat",
-"p": 27.0,
-"kcal": 223,
-"c": 0,
-"f": 13.0,
-"cup": 140
+"p": 27.3,
+"kcal": 239,
+"c": 0.0,
+"f": 13.6,
+"cup": 140,
+"fdc": 171450,
+"usda": "Chicken, broilers or fryers, meat and skin, cooked, roasted"
 },
 {
 "id": "f9",
 "name": "Chicken tenders, breaded, cooked",
 "cat": "Meat",
-"p": 17.0,
-"kcal": 270,
-"c": 15,
-"f": 16.0,
+"p": 14.6,
+"kcal": 240,
+"c": 14.9,
+"f": 13.6,
 "piece": 30,
-"pieceName": "tender"
+"pieceName": "tender",
+"fdc": 173346,
+"usda": "Chicken tenders, breaded, frozen, prepared"
 },
 {
 "id": "f10",
 "name": "Chicken nuggets, frozen, cooked",
 "cat": "Meat",
-"p": 15.0,
-"kcal": 296,
-"c": 15,
-"f": 19.0,
+"p": 12.0,
+"kcal": 268,
+"c": 16.1,
+"f": 17.3,
 "piece": 16,
-"pieceName": "nugget"
+"pieceName": "nugget",
+"fdc": 172111,
+"usda": "Chicken, nuggets, dark and white meat, precooked, frozen, not reheated"
 },
 {
 "id": "f11",
@@ -122,28 +142,33 @@
 "c": 3,
 "f": 10.0,
 "piece": 85,
-"pieceName": "link"
+"pieceName": "link",
+"usda": null
 },
 {
 "id": "f12",
 "name": "Ground turkey 93% lean, cooked",
 "cat": "Meat",
-"p": 27.0,
-"kcal": 213,
-"c": 0,
-"f": 11.6,
-"cup": 130
+"p": 27.4,
+"kcal": 203,
+"c": 0.0,
+"f": 10.4,
+"cup": 130,
+"fdc": 171506,
+"usda": "Turkey, Ground, cooked"
 },
 {
 "id": "f13",
 "name": "Turkey breast deli slices",
 "cat": "Meat",
-"p": 17.0,
-"kcal": 104,
-"c": 3.5,
-"f": 2.0,
+"p": 14.8,
+"kcal": 106,
+"c": 2.2,
+"f": 3.8,
 "piece": 28,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 172941,
+"usda": "Turkey breast, sliced, prepackaged"
 },
 {
 "id": "f14",
@@ -154,17 +179,20 @@
 "c": 4,
 "f": 26.0,
 "piece": 15,
-"pieceName": "slice"
+"pieceName": "slice",
+"usda": null
 },
 {
 "id": "f15",
 "name": "Ground beef 80/20, cooked",
 "cat": "Meat",
-"p": 25.6,
-"kcal": 254,
-"c": 0,
-"f": 17.4,
-"cup": 130
+"p": 25.8,
+"kcal": 270,
+"c": 0.0,
+"f": 17.8,
+"cup": 130,
+"fdc": 171797,
+"usda": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled"
 },
 {
 "id": "f16",
@@ -172,47 +200,57 @@
 "cat": "Meat",
 "p": 26.1,
 "kcal": 217,
-"c": 0,
-"f": 11.7,
-"cup": 130
+"c": 0.0,
+"f": 11.8,
+"cup": 130,
+"fdc": 174031,
+"usda": "Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled"
 },
 {
 "id": "f17",
 "name": "Beef patty 1/4 lb, cooked",
 "cat": "Meat",
-"p": 25.6,
-"kcal": 254,
-"c": 0,
-"f": 17.4,
+"p": 25.8,
+"kcal": 270,
+"c": 0.0,
+"f": 17.8,
 "piece": 85,
-"pieceName": "patty"
+"pieceName": "patty",
+"fdc": 171797,
+"usda": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled"
 },
 {
 "id": "f18",
 "name": "Sirloin steak, cooked",
 "cat": "Meat",
-"p": 29.0,
-"kcal": 206,
-"c": 0,
-"f": 9.0
+"p": 27.0,
+"kcal": 243,
+"c": 0.0,
+"f": 14.2,
+"fdc": 168727,
+"usda": "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, broiled"
 },
 {
 "id": "f19",
 "name": "Sirloin steak, raw",
 "cat": "Meat",
-"p": 21.0,
-"kcal": 145,
-"c": 0,
-"f": 6.0
+"p": 20.3,
+"kcal": 201,
+"c": 0.0,
+"f": 12.7,
+"fdc": 168726,
+"usda": "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw"
 },
 {
 "id": "f20",
 "name": "Ribeye steak, cooked",
 "cat": "Meat",
-"p": 24.0,
-"kcal": 291,
-"c": 0,
-"f": 22.0
+"p": 23.9,
+"kcal": 285,
+"c": 0.0,
+"f": 21.1,
+"fdc": 172165,
+"usda": "Beef, rib eye steak, boneless, lip off, separable lean and fat, trimmed to 0\" fat, choice, cooked, grilled"
 },
 {
 "id": "f21",
@@ -220,129 +258,153 @@
 "cat": "Meat",
 "p": 33.2,
 "kcal": 410,
-"c": 11,
+"c": 11.0,
 "f": 25.6,
 "piece": 28,
-"pieceName": "piece"
+"pieceName": "piece",
+"fdc": 167536,
+"usda": "Snacks, beef jerky, chopped and formed"
 },
 {
 "id": "f22",
 "name": "Meatballs, frozen precooked",
 "cat": "Meat",
-"p": 14.0,
+"p": 14.4,
 "kcal": 286,
-"c": 9,
-"f": 22.0,
+"c": 8.1,
+"f": 22.2,
 "piece": 28,
-"pieceName": "meatball"
+"pieceName": "meatball",
+"fdc": 171638,
+"usda": "Meatballs, frozen, Italian style"
 },
 {
 "id": "f23",
 "name": "Hot dog (beef)",
 "cat": "Meat",
-"p": 11.0,
-"kcal": 290,
-"c": 4,
-"f": 26.0,
+"p": 11.7,
+"kcal": 315,
+"c": 3.0,
+"f": 28.1,
 "piece": 45,
-"pieceName": "hot dog"
+"pieceName": "hot dog",
+"fdc": 173862,
+"usda": "Frankfurter, beef, unheated"
 },
 {
 "id": "f24",
 "name": "Pork chop, cooked",
 "cat": "Meat",
-"p": 27.0,
-"kcal": 231,
-"c": 0,
-"f": 14.0,
+"p": 25.6,
+"kcal": 209,
+"c": 0.0,
+"f": 11.1,
 "piece": 145,
-"pieceName": "chop"
+"pieceName": "chop",
+"fdc": 167827,
+"usda": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled"
 },
 {
 "id": "f25",
 "name": "Pork tenderloin, cooked",
 "cat": "Meat",
-"p": 26.0,
+"p": 26.2,
 "kcal": 143,
-"c": 0,
-"f": 3.5
+"c": 0.0,
+"f": 3.5,
+"fdc": 168250,
+"usda": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted"
 },
 {
 "id": "f26",
 "name": "Bacon, cooked",
 "cat": "Meat",
-"p": 37.0,
-"kcal": 541,
+"p": 35.7,
+"kcal": 548,
 "c": 1.4,
-"f": 42.0,
+"f": 43.3,
 "piece": 8,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 167914,
+"usda": "Pork, cured, bacon, cooked, baked"
 },
 {
 "id": "f27",
 "name": "Ham, sliced deli",
 "cat": "Meat",
 "p": 16.6,
-"kcal": 107,
-"c": 2.7,
-"f": 3.9,
+"kcal": 164,
+"c": 3.6,
+"f": 8.8,
 "piece": 28,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 173864,
+"usda": "Ham, sliced, regular (approximately 11% fat)"
 },
 {
 "id": "f28",
 "name": "Pepperoni",
 "cat": "Meat",
-"p": 19.0,
+"p": 19.2,
 "kcal": 504,
-"c": 1,
-"f": 46.0,
+"c": 1.2,
+"f": 46.3,
 "piece": 2,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 174575,
+"usda": "Pepperoni, beef and pork, sliced"
 },
 {
 "id": "f29",
 "name": "Salami",
 "cat": "Meat",
 "p": 21.9,
-"kcal": 378,
-"c": 1,
-"f": 31.0,
+"kcal": 336,
+"c": 2.4,
+"f": 25.9,
 "piece": 10,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 172936,
+"usda": "Salami, cooked, beef and pork"
 },
 {
 "id": "f30",
 "name": "Breakfast sausage link, cooked",
 "cat": "Meat",
-"p": 14.0,
-"kcal": 325,
-"c": 2,
-"f": 28.0,
+"p": 15.1,
+"kcal": 438,
+"c": 0.6,
+"f": 41.7,
 "piece": 23,
-"pieceName": "link"
+"pieceName": "link",
+"fdc": 172971,
+"usda": "Pork sausage, link/patty, fully cooked, microwaved"
 },
 {
 "id": "f31",
 "name": "Salmon, cooked",
 "cat": "Fish",
-"p": 25.4,
+"p": 22.1,
 "kcal": 206,
-"c": 0,
-"f": 12.4,
+"c": 0.0,
+"f": 12.3,
 "piece": 154,
-"pieceName": "fillet"
+"pieceName": "fillet",
+"fdc": 175168,
+"usda": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
 },
 {
 "id": "f32",
 "name": "Tilapia, cooked",
 "cat": "Fish",
-"p": 26.2,
+"p": 26.1,
 "kcal": 128,
-"c": 0,
-"f": 2.7,
+"c": 0.0,
+"f": 2.6,
 "piece": 87,
-"pieceName": "fillet"
+"pieceName": "fillet",
+"fdc": 175177,
+"usda": "Fish, tilapia, cooked, dry heat"
 },
 {
 "id": "f33",
@@ -350,10 +412,12 @@
 "cat": "Fish",
 "p": 22.8,
 "kcal": 105,
-"c": 0,
+"c": 0.0,
 "f": 0.9,
 "piece": 180,
-"pieceName": "fillet"
+"pieceName": "fillet",
+"fdc": 171956,
+"usda": "Fish, cod, Atlantic, cooked, dry heat"
 },
 {
 "id": "f34",
@@ -365,7 +429,9 @@
 "f": 0.3,
 "cup": 145,
 "piece": 6,
-"pieceName": "shrimp"
+"pieceName": "shrimp",
+"fdc": 175180,
+"usda": "Crustaceans, shrimp, cooked"
 },
 {
 "id": "f35",
@@ -373,10 +439,12 @@
 "cat": "Fish",
 "p": 11.0,
 "kcal": 277,
-"c": 24,
-"f": 15.0,
+"c": 21.7,
+"f": 16.2,
 "piece": 28,
-"pieceName": "stick"
+"pieceName": "stick",
+"fdc": 174195,
+"usda": "Fish, fish sticks, frozen, prepared"
 },
 {
 "id": "f36",
@@ -388,7 +456,9 @@
 "f": 9.5,
 "cup": 243,
 "piece": 50,
-"pieceName": "large egg"
+"pieceName": "large egg",
+"fdc": 171287,
+"usda": "Egg, whole, raw, fresh"
 },
 {
 "id": "f37",
@@ -400,7 +470,9 @@
 "f": 10.6,
 "cup": 136,
 "piece": 50,
-"pieceName": "large egg"
+"pieceName": "large egg",
+"fdc": 173424,
+"usda": "Egg, whole, cooked, hard-boiled"
 },
 {
 "id": "f38",
@@ -412,17 +484,21 @@
 "f": 0.2,
 "cup": 243,
 "piece": 33,
-"pieceName": "egg white"
+"pieceName": "egg white",
+"fdc": 172183,
+"usda": "Egg, white, raw, fresh"
 },
 {
 "id": "f39",
 "name": "Milk, whole",
 "cat": "Eggs & dairy",
-"p": 3.2,
+"p": 3.1,
 "kcal": 61,
 "c": 4.8,
-"f": 3.3,
-"cup": 244
+"f": 3.2,
+"cup": 244,
+"fdc": 171265,
+"usda": "Milk, whole, 3.25% milkfat, with added vitamin D"
 },
 {
 "id": "f40",
@@ -432,7 +508,9 @@
 "kcal": 50,
 "c": 4.8,
 "f": 2.0,
-"cup": 244
+"cup": 244,
+"fdc": 171267,
+"usda": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
 },
 {
 "id": "f41",
@@ -442,17 +520,21 @@
 "kcal": 34,
 "c": 5.0,
 "f": 0.1,
-"cup": 245
+"cup": 245,
+"fdc": 171269,
+"usda": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
 },
 {
 "id": "f42",
 "name": "Chocolate milk, 2%",
 "cat": "Eggs & dairy",
-"p": 3.2,
-"kcal": 77,
-"c": 12,
+"p": 3.0,
+"kcal": 76,
+"c": 12.1,
 "f": 1.9,
-"cup": 250
+"cup": 250,
+"fdc": 170880,
+"usda": "Milk, chocolate, fluid, commercial, reduced fat, with added vitamin A and vitamin D"
 },
 {
 "id": "f43",
@@ -462,19 +544,22 @@
 "kcal": 50,
 "c": 2.5,
 "f": 1.9,
-"cup": 240
+"cup": 240,
+"usda": null
 },
 {
 "id": "f44",
 "name": "Greek yogurt, plain nonfat",
 "cat": "Eggs & dairy",
-"p": 10.3,
+"p": 10.2,
 "kcal": 59,
 "c": 3.6,
 "f": 0.4,
 "cup": 245,
 "piece": 170,
-"pieceName": "cup (170 g)"
+"pieceName": "cup (170 g)",
+"fdc": 170894,
+"usda": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f45",
@@ -486,83 +571,99 @@
 "f": 5.0,
 "cup": 245,
 "piece": 170,
-"pieceName": "cup (170 g)"
+"pieceName": "cup (170 g)",
+"fdc": 171304,
+"usda": "Yogurt, Greek, plain, whole milk"
 },
 {
 "id": "f46",
 "name": "Yogurt, regular flavored",
 "cat": "Eggs & dairy",
-"p": 3.5,
-"kcal": 99,
-"c": 17,
-"f": 1.4,
+"p": 4.4,
+"kcal": 102,
+"c": 19.1,
+"f": 1.1,
 "cup": 245,
 "piece": 170,
-"pieceName": "cup (170 g)"
+"pieceName": "cup (170 g)",
+"fdc": 171285,
+"usda": "Yogurt, fruit, low fat, 10 grams protein per 8 ounce"
 },
 {
 "id": "f47",
 "name": "Cottage cheese, 2%",
 "cat": "Eggs & dairy",
-"p": 11.8,
+"p": 10.4,
 "kcal": 81,
-"c": 3.7,
+"c": 4.8,
 "f": 2.3,
-"cup": 226
+"cup": 226,
+"fdc": 172182,
+"usda": "Cheese, cottage, lowfat, 2% milkfat"
 },
 {
 "id": "f48",
 "name": "Cheddar cheese",
 "cat": "Eggs & dairy",
-"p": 24.9,
+"p": 22.9,
 "kcal": 403,
-"c": 1.3,
-"f": 33.1,
+"c": 3.4,
+"f": 33.3,
 "cup": 113,
 "piece": 28,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 173414,
+"usda": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f49",
 "name": "Cheddar, shredded",
 "cat": "Eggs & dairy",
-"p": 24.9,
+"p": 22.9,
 "kcal": 403,
-"c": 1.3,
-"f": 33.1,
-"cup": 113
+"c": 3.4,
+"f": 33.3,
+"cup": 113,
+"fdc": 173414,
+"usda": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f50",
 "name": "Mozzarella, shredded (part skim)",
 "cat": "Eggs & dairy",
 "p": 24.3,
-"kcal": 280,
-"c": 3.1,
-"f": 17.1,
-"cup": 112
+"kcal": 254,
+"c": 2.8,
+"f": 15.9,
+"cup": 112,
+"fdc": 170847,
+"usda": "Cheese, mozzarella, part skim milk"
 },
 {
 "id": "f51",
 "name": "Mozzarella string cheese",
 "cat": "Eggs & dairy",
-"p": 24.0,
-"kcal": 286,
-"c": 4,
-"f": 18.0,
+"p": 23.8,
+"kcal": 295,
+"c": 5.6,
+"f": 19.8,
 "piece": 28,
-"pieceName": "stick"
+"pieceName": "stick",
+"fdc": 171244,
+"usda": "Cheese, mozzarella, low moisture, part-skim"
 },
 {
 "id": "f52",
 "name": "American cheese slice",
 "cat": "Eggs & dairy",
-"p": 16.0,
-"kcal": 371,
-"c": 8,
-"f": 30.0,
+"p": 18.1,
+"kcal": 366,
+"c": 4.8,
+"f": 30.7,
 "piece": 21,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 170853,
+"usda": "Cheese, pasteurized process, American, fortified with vitamin D"
 },
 {
 "id": "f53",
@@ -572,7 +673,9 @@
 "kcal": 420,
 "c": 13.9,
 "f": 27.8,
-"cup": 100
+"cup": 100,
+"fdc": 171247,
+"usda": "Cheese, parmesan, grated"
 },
 {
 "id": "f54",
@@ -582,19 +685,23 @@
 "kcal": 350,
 "c": 5.5,
 "f": 34.4,
-"cup": 232
+"cup": 232,
+"fdc": 173418,
+"usda": "Cheese, cream"
 },
 {
 "id": "f55",
 "name": "Butter",
 "cat": "Eggs & dairy",
-"p": 0.9,
+"p": 0.8,
 "kcal": 717,
 "c": 0.1,
 "f": 81.1,
 "cup": 227,
 "piece": 14,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 173410,
+"usda": "Butter, salted"
 },
 {
 "id": "f56",
@@ -605,7 +712,8 @@
 "c": 10,
 "f": 6.0,
 "piece": 31,
-"pieceName": "scoop"
+"pieceName": "scoop",
+"usda": null
 },
 {
 "id": "f57",
@@ -617,7 +725,8 @@
 "f": 0.8,
 "cup": 240,
 "piece": 325,
-"pieceName": "bottle"
+"pieceName": "bottle",
+"usda": null
 },
 {
 "id": "f58",
@@ -625,9 +734,11 @@
 "cat": "Eggs & dairy",
 "p": 3.5,
 "kcal": 207,
-"c": 24,
+"c": 23.6,
 "f": 11.0,
-"cup": 132
+"cup": 132,
+"fdc": 167575,
+"usda": "Ice creams, vanilla"
 },
 {
 "id": "f59",
@@ -637,17 +748,21 @@
 "kcal": 130,
 "c": 28.2,
 "f": 0.3,
-"cup": 158
+"cup": 158,
+"fdc": 168878,
+"usda": "Rice, white, long-grain, regular, enriched, cooked"
 },
 {
 "id": "f60",
 "name": "Brown rice, cooked",
 "cat": "Grains",
-"p": 2.6,
+"p": 2.7,
 "kcal": 123,
 "c": 25.6,
 "f": 1.0,
-"cup": 195
+"cup": 195,
+"fdc": 169704,
+"usda": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f61",
@@ -659,7 +774,8 @@
 "f": 1.6,
 "cup": 158,
 "piece": 250,
-"pieceName": "pouch"
+"pieceName": "pouch",
+"usda": null
 },
 {
 "id": "f62",
@@ -669,7 +785,9 @@
 "kcal": 158,
 "c": 30.9,
 "f": 0.9,
-"cup": 140
+"cup": 140,
+"fdc": 169737,
+"usda": "Pasta, cooked, enriched, without added salt"
 },
 {
 "id": "f63",
@@ -679,17 +797,21 @@
 "kcal": 371,
 "c": 74.7,
 "f": 1.5,
-"cup": 91
+"cup": 91,
+"fdc": 169736,
+"usda": "Pasta, dry, enriched"
 },
 {
 "id": "f64",
 "name": "Mac and cheese, boxed, prepared",
 "cat": "Grains",
-"p": 5.0,
+"p": 6.7,
 "kcal": 164,
-"c": 22,
-"f": 5.6,
-"cup": 210
+"c": 23.1,
+"f": 5.0,
+"cup": 210,
+"fdc": 169770,
+"usda": "Macaroni and cheese, box mix with cheese sauce, prepared"
 },
 {
 "id": "f65",
@@ -699,7 +821,9 @@
 "kcal": 379,
 "c": 67.7,
 "f": 6.5,
-"cup": 81
+"cup": 81,
+"fdc": 173904,
+"usda": "Cereals, oats, regular and quick, not fortified, dry"
 },
 {
 "id": "f66",
@@ -709,106 +833,125 @@
 "kcal": 71,
 "c": 12,
 "f": 1.5,
-"cup": 234
+"cup": 234,
+"usda": null
 },
 {
 "id": "f67",
 "name": "Instant oatmeal packet",
 "cat": "Grains",
-"p": 10.0,
-"kcal": 370,
-"c": 70,
-"f": 6.5,
+"p": 9.2,
+"kcal": 368,
+"c": 76.9,
+"f": 4.6,
 "piece": 43,
-"pieceName": "packet"
+"pieceName": "packet",
+"fdc": 173907,
+"usda": "Cereals, QUAKER, Instant Oatmeal, maple and brown sugar, dry"
 },
 {
 "id": "f68",
 "name": "White bread",
 "cat": "Grains",
-"p": 9.4,
+"p": 8.8,
 "kcal": 266,
-"c": 49,
+"c": 49.4,
 "f": 3.3,
 "piece": 28,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 174924,
+"usda": "Bread, white, commercially prepared (includes soft bread crumbs)"
 },
 {
 "id": "f69",
 "name": "Whole wheat bread",
 "cat": "Grains",
-"p": 12.5,
+"p": 12.4,
 "kcal": 252,
-"c": 43,
+"c": 42.7,
 "f": 3.5,
 "piece": 32,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 172688,
+"usda": "Bread, whole-wheat, commercially prepared"
 },
 {
 "id": "f70",
 "name": "Hamburger bun",
 "cat": "Grains",
-"p": 9.0,
+"p": 9.8,
 "kcal": 279,
-"c": 50,
-"f": 4.3,
+"c": 50.1,
+"f": 3.9,
 "piece": 52,
-"pieceName": "bun"
+"pieceName": "bun",
+"fdc": 172796,
+"usda": "Rolls, hamburger or hotdog, plain"
 },
 {
 "id": "f71",
 "name": "Hot dog bun",
 "cat": "Grains",
-"p": 9.0,
+"p": 9.8,
 "kcal": 279,
-"c": 50,
-"f": 4.3,
+"c": 50.1,
+"f": 3.9,
 "piece": 43,
-"pieceName": "bun"
+"pieceName": "bun",
+"fdc": 172796,
+"usda": "Rolls, hamburger or hotdog, plain"
 },
 {
 "id": "f72",
 "name": "Bagel, plain",
 "cat": "Grains",
-"p": 10.0,
-"kcal": 257,
-"c": 50,
-"f": 1.6,
+"p": 10.6,
+"kcal": 264,
+"c": 52.4,
+"f": 1.3,
 "piece": 105,
-"pieceName": "bagel"
+"pieceName": "bagel",
+"fdc": 174899,
+"usda": "Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)"
 },
 {
 "id": "f73",
 "name": "English muffin",
 "cat": "Grains",
-"p": 8.9,
-"kcal": 227,
-"c": 44,
-"f": 1.7,
+"p": 8.0,
+"kcal": 232,
+"c": 46.0,
+"f": 1.8,
 "piece": 57,
-"pieceName": "muffin"
+"pieceName": "muffin",
+"fdc": 167515,
+"usda": "George Weston Bakeries, Thomas English Muffins"
 },
 {
 "id": "f74",
 "name": "Flour tortilla (large, 10 in)",
 "cat": "Grains",
-"p": 8.0,
-"kcal": 304,
-"c": 50,
-"f": 7.6,
+"p": 8.7,
+"kcal": 325,
+"c": 55.6,
+"f": 7.1,
 "piece": 72,
-"pieceName": "tortilla"
+"pieceName": "tortilla",
+"fdc": 173242,
+"usda": "Tortillas, ready-to-bake or -fry, flour, without added calcium"
 },
 {
 "id": "f75",
 "name": "Flour tortilla (small, 6 in)",
 "cat": "Grains",
-"p": 8.0,
-"kcal": 304,
-"c": 50,
-"f": 7.6,
+"p": 8.7,
+"kcal": 325,
+"c": 55.6,
+"f": 7.1,
 "piece": 32,
-"pieceName": "tortilla"
+"pieceName": "tortilla",
+"fdc": 173242,
+"usda": "Tortillas, ready-to-bake or -fry, flour, without added calcium"
 },
 {
 "id": "f76",
@@ -819,47 +962,57 @@
 "c": 44.6,
 "f": 2.9,
 "piece": 26,
-"pieceName": "tortilla"
+"pieceName": "tortilla",
+"fdc": 175036,
+"usda": "Tortillas, ready-to-bake or -fry, corn"
 },
 {
 "id": "f77",
 "name": "Breadcrumbs, plain",
 "cat": "Grains",
-"p": 13.4,
+"p": 13.3,
 "kcal": 395,
-"c": 72,
+"c": 72.0,
 "f": 5.3,
-"cup": 108
+"cup": 108,
+"fdc": 174928,
+"usda": "Bread, crumbs, dry, grated, plain"
 },
 {
 "id": "f78",
 "name": "Panko breadcrumbs",
 "cat": "Grains",
-"p": 12.0,
-"kcal": 367,
-"c": 78,
-"f": 2.5,
-"cup": 60
+"p": 14.1,
+"kcal": 383,
+"c": 68.5,
+"f": 5.5,
+"cup": 60,
+"fdc": 172806,
+"usda": "Bread, crumbs, dry, grated, seasoned"
 },
 {
 "id": "f79",
 "name": "Cereal, corn flakes",
 "cat": "Grains",
-"p": 7.5,
-"kcal": 357,
-"c": 84,
-"f": 0.4,
-"cup": 28
+"p": 5.9,
+"kcal": 384,
+"c": 88.0,
+"f": 0.9,
+"cup": 28,
+"fdc": 174648,
+"usda": "Cereals ready-to-eat, RALSTON Corn Flakes"
 },
 {
 "id": "f80",
 "name": "Cereal, Cheerios-type oat rings",
 "cat": "Grains",
-"p": 12.0,
-"kcal": 367,
-"c": 73,
-"f": 6.7,
-"cup": 28
+"p": 12.4,
+"kcal": 372,
+"c": 73.2,
+"f": 6.6,
+"cup": 28,
+"fdc": 173884,
+"usda": "Cereals ready-to-eat, GENERAL MILLS, CHEERIOS"
 },
 {
 "id": "f81",
@@ -869,7 +1022,9 @@
 "kcal": 489,
 "c": 53.9,
 "f": 24.3,
-"cup": 122
+"cup": 122,
+"fdc": 171646,
+"usda": "Cereals ready-to-eat, granola, homemade"
 },
 {
 "id": "f82",
@@ -877,52 +1032,62 @@
 "cat": "Grains",
 "p": 6.4,
 "kcal": 227,
-"c": 28,
+"c": 28.3,
 "f": 9.7,
 "piece": 38,
-"pieceName": "pancake"
+"pieceName": "pancake",
+"fdc": 175009,
+"usda": "Pancakes, plain, prepared from recipe"
 },
 {
 "id": "f83",
 "name": "Waffle, frozen",
 "cat": "Grains",
-"p": 6.6,
-"kcal": 273,
-"c": 41,
-"f": 9.2,
+"p": 6.5,
+"kcal": 285,
+"c": 43.0,
+"f": 9.7,
 "piece": 35,
-"pieceName": "waffle"
+"pieceName": "waffle",
+"fdc": 175038,
+"usda": "Waffles, plain, frozen, ready-to-heat"
 },
 {
 "id": "f84",
 "name": "Crackers, saltine",
 "cat": "Grains",
 "p": 9.5,
-"kcal": 421,
-"c": 74,
+"kcal": 418,
+"c": 74.0,
 "f": 8.6,
 "piece": 3,
-"pieceName": "cracker"
+"pieceName": "cracker",
+"fdc": 172746,
+"usda": "Crackers, saltines (includes oyster, soda, soup)"
 },
 {
 "id": "f85",
 "name": "Pretzels",
 "cat": "Grains",
 "p": 10.0,
-"kcal": 380,
-"c": 80,
+"kcal": 384,
+"c": 80.4,
 "f": 2.9,
-"cup": 60
+"cup": 60,
+"fdc": 167555,
+"usda": "Snacks, pretzels, hard, plain, salted"
 },
 {
 "id": "f86",
 "name": "Popcorn, air-popped",
 "cat": "Grains",
-"p": 13.0,
+"p": 12.9,
 "kcal": 387,
-"c": 78,
+"c": 77.8,
 "f": 4.5,
-"cup": 8
+"cup": 8,
+"fdc": 167959,
+"usda": "Snacks, popcorn, air-popped"
 },
 {
 "id": "f87",
@@ -931,7 +1096,8 @@
 "p": 8.0,
 "kcal": 266,
 "c": 49,
-"f": 3.6
+"f": 3.6,
+"usda": null
 },
 {
 "id": "f88",
@@ -941,7 +1107,8 @@
 "kcal": 188,
 "c": 26,
 "f": 7.0,
-"cup": 227
+"cup": 227,
+"usda": null
 },
 {
 "id": "f89",
@@ -949,11 +1116,13 @@
 "cat": "Vegetables",
 "p": 2.5,
 "kcal": 93,
-"c": 21.2,
+"c": 21.1,
 "f": 0.1,
 "cup": 122,
 "piece": 173,
-"pieceName": "medium potato"
+"pieceName": "medium potato",
+"fdc": 170093,
+"usda": "Potatoes, baked, flesh and skin, without salt"
 },
 {
 "id": "f90",
@@ -965,7 +1134,9 @@
 "f": 0.1,
 "cup": 150,
 "piece": 213,
-"pieceName": "medium potato"
+"pieceName": "medium potato",
+"fdc": 170026,
+"usda": "Potatoes, flesh and skin, raw"
 },
 {
 "id": "f91",
@@ -974,43 +1145,51 @@
 "p": 2.0,
 "kcal": 90,
 "c": 20.7,
-"f": 0.2,
+"f": 0.1,
 "cup": 200,
 "piece": 114,
-"pieceName": "medium"
+"pieceName": "medium",
+"fdc": 168483,
+"usda": "Sweet potato, cooked, baked in skin, flesh, without salt"
 },
 {
 "id": "f92",
 "name": "French fries, frozen, oven/air-fried",
 "cat": "Vegetables",
-"p": 3.4,
-"kcal": 172,
-"c": 27,
-"f": 6.3,
-"cup": 75
+"p": 2.7,
+"kcal": 168,
+"c": 28.7,
+"f": 5.2,
+"cup": 75,
+"fdc": 170118,
+"usda": "Potatoes, french fried, all types, salt not added in processing, frozen, oven-heated"
 },
 {
 "id": "f93",
 "name": "Tater tots, frozen, cooked",
 "cat": "Vegetables",
-"p": 2.5,
-"kcal": 190,
-"c": 24,
-"f": 9.5,
+"p": 2.1,
+"kcal": 192,
+"c": 27.3,
+"f": 9.1,
 "cup": 80,
 "piece": 9,
-"pieceName": "tot"
+"pieceName": "tot",
+"fdc": 170048,
+"usda": "Potato puffs, frozen, oven-heated"
 },
 {
 "id": "f94",
 "name": "Hash browns, frozen patty, cooked",
 "cat": "Vegetables",
-"p": 2.4,
-"kcal": 265,
-"c": 30,
-"f": 15.0,
+"p": 2.6,
+"kcal": 219,
+"c": 28.5,
+"f": 11.6,
 "piece": 64,
-"pieceName": "patty"
+"pieceName": "patty",
+"fdc": 170044,
+"usda": "Potatoes, hash brown, frozen, plain, prepared, pan fried in canola oil"
 },
 {
 "id": "f95",
@@ -1020,7 +1199,9 @@
 "kcal": 35,
 "c": 7.2,
 "f": 0.4,
-"cup": 156
+"cup": 156,
+"fdc": 169967,
+"usda": "Broccoli, cooked, boiled, drained, without salt"
 },
 {
 "id": "f96",
@@ -1030,7 +1211,9 @@
 "kcal": 35,
 "c": 7.9,
 "f": 0.3,
-"cup": 125
+"cup": 125,
+"fdc": 169141,
+"usda": "Beans, snap, green, cooked, boiled, drained, without salt"
 },
 {
 "id": "f97",
@@ -1038,11 +1221,13 @@
 "cat": "Vegetables",
 "p": 3.4,
 "kcal": 96,
-"c": 21,
+"c": 21.0,
 "f": 1.5,
 "cup": 164,
 "piece": 103,
-"pieceName": "ear"
+"pieceName": "ear",
+"fdc": 169999,
+"usda": "Corn, sweet, yellow, cooked, boiled, drained, without salt"
 },
 {
 "id": "f98",
@@ -1054,7 +1239,9 @@
 "f": 0.2,
 "cup": 128,
 "piece": 61,
-"pieceName": "carrot"
+"pieceName": "carrot",
+"fdc": 170393,
+"usda": "Carrots, raw"
 },
 {
 "id": "f99",
@@ -1066,29 +1253,35 @@
 "f": 0.1,
 "cup": 128,
 "piece": 10,
-"pieceName": "baby carrot"
+"pieceName": "baby carrot",
+"fdc": 168568,
+"usda": "Carrots, baby, raw"
 },
 {
 "id": "f100",
 "name": "Peas, cooked",
 "cat": "Vegetables",
-"p": 5.4,
-"kcal": 84,
-"c": 15.6,
-"f": 0.2,
-"cup": 160
+"p": 5.2,
+"kcal": 78,
+"c": 14.3,
+"f": 0.3,
+"cup": 160,
+"fdc": 170017,
+"usda": "Peas, green, frozen, cooked, boiled, drained, without salt"
 },
 {
 "id": "f101",
 "name": "Bell pepper, raw",
 "cat": "Vegetables",
 "p": 1.0,
-"kcal": 31,
-"c": 6,
+"kcal": 26,
+"c": 6.0,
 "f": 0.3,
 "cup": 149,
 "piece": 119,
-"pieceName": "pepper"
+"pieceName": "pepper",
+"fdc": 170108,
+"usda": "Peppers, sweet, red, raw"
 },
 {
 "id": "f102",
@@ -1100,7 +1293,9 @@
 "f": 0.1,
 "cup": 160,
 "piece": 110,
-"pieceName": "onion"
+"pieceName": "onion",
+"fdc": 170000,
+"usda": "Onions, raw"
 },
 {
 "id": "f103",
@@ -1110,7 +1305,9 @@
 "kcal": 17,
 "c": 3.3,
 "f": 0.3,
-"cup": 47
+"cup": 47,
+"fdc": 169247,
+"usda": "Lettuce, cos or romaine, raw"
 },
 {
 "id": "f104",
@@ -1122,7 +1319,9 @@
 "f": 0.2,
 "cup": 180,
 "piece": 123,
-"pieceName": "tomato"
+"pieceName": "tomato",
+"fdc": 170457,
+"usda": "Tomatoes, red, ripe, raw, year round average"
 },
 {
 "id": "f105",
@@ -1134,7 +1333,9 @@
 "f": 0.1,
 "cup": 104,
 "piece": 300,
-"pieceName": "cucumber"
+"pieceName": "cucumber",
+"fdc": 168409,
+"usda": "Cucumber, with peel, raw"
 },
 {
 "id": "f106",
@@ -1144,7 +1345,9 @@
 "kcal": 15,
 "c": 2.7,
 "f": 0.4,
-"cup": 180
+"cup": 180,
+"fdc": 169292,
+"usda": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt"
 },
 {
 "id": "f107",
@@ -1154,41 +1357,49 @@
 "kcal": 22,
 "c": 3.3,
 "f": 0.3,
-"cup": 70
+"cup": 70,
+"fdc": 169251,
+"usda": "Mushrooms, white, raw"
 },
 {
 "id": "f108",
 "name": "Pizza sauce",
 "cat": "Vegetables",
-"p": 2.0,
+"p": 2.2,
 "kcal": 54,
-"c": 9,
-"f": 1.4,
+"c": 8.7,
+"f": 1.1,
 "cup": 250,
 "piece": 16,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 172880,
+"usda": "Sauce, pizza, canned, ready-to-serve"
 },
 {
 "id": "f109",
 "name": "Marinara / pasta sauce",
 "cat": "Vegetables",
-"p": 1.6,
+"p": 1.4,
 "kcal": 50,
-"c": 8,
-"f": 1.5,
-"cup": 250
+"c": 7.4,
+"f": 1.6,
+"cup": 250,
+"fdc": 171192,
+"usda": "Sauce, pasta, spaghetti/marinara, ready-to-serve"
 },
 {
 "id": "f110",
 "name": "Salsa",
 "cat": "Vegetables",
 "p": 1.5,
-"kcal": 36,
-"c": 7,
+"kcal": 29,
+"c": 6.6,
 "f": 0.2,
 "cup": 260,
 "piece": 16,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 174524,
+"usda": "Sauce, salsa, ready-to-serve"
 },
 {
 "id": "f111",
@@ -1200,7 +1411,9 @@
 "f": 0.3,
 "cup": 150,
 "piece": 118,
-"pieceName": "medium banana"
+"pieceName": "medium banana",
+"fdc": 173944,
+"usda": "Bananas, raw"
 },
 {
 "id": "f112",
@@ -1212,7 +1425,9 @@
 "f": 0.2,
 "cup": 125,
 "piece": 182,
-"pieceName": "medium apple"
+"pieceName": "medium apple",
+"fdc": 171688,
+"usda": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f113",
@@ -1224,7 +1439,9 @@
 "f": 0.1,
 "cup": 180,
 "piece": 131,
-"pieceName": "orange"
+"pieceName": "orange",
+"fdc": 169097,
+"usda": "Oranges, raw, all commercial varieties"
 },
 {
 "id": "f114",
@@ -1236,7 +1453,9 @@
 "f": 0.2,
 "cup": 151,
 "piece": 5,
-"pieceName": "grape"
+"pieceName": "grape",
+"fdc": 174683,
+"usda": "Grapes, red or green (European type, such as Thompson seedless), raw"
 },
 {
 "id": "f115",
@@ -1248,7 +1467,9 @@
 "f": 0.3,
 "cup": 152,
 "piece": 12,
-"pieceName": "strawberry"
+"pieceName": "strawberry",
+"fdc": 167762,
+"usda": "Strawberries, raw"
 },
 {
 "id": "f116",
@@ -1258,7 +1479,9 @@
 "kcal": 57,
 "c": 14.5,
 "f": 0.3,
-"cup": 148
+"cup": 148,
+"fdc": 171711,
+"usda": "Blueberries, raw"
 },
 {
 "id": "f117",
@@ -1268,7 +1491,9 @@
 "kcal": 50,
 "c": 13.1,
 "f": 0.1,
-"cup": 165
+"cup": 165,
+"fdc": 169124,
+"usda": "Pineapple, raw, all varieties"
 },
 {
 "id": "f118",
@@ -1276,19 +1501,23 @@
 "cat": "Fruit",
 "p": 0.6,
 "kcal": 30,
-"c": 7.6,
-"f": 0.2,
-"cup": 152
+"c": 7.5,
+"f": 0.1,
+"cup": 152,
+"fdc": 167765,
+"usda": "Watermelon, raw"
 },
 {
 "id": "f119",
 "name": "Raisins",
 "cat": "Fruit",
-"p": 3.1,
+"p": 3.3,
 "kcal": 299,
-"c": 79.2,
-"f": 0.5,
-"cup": 145
+"c": 79.3,
+"f": 0.2,
+"cup": 145,
+"fdc": 168165,
+"usda": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f120",
@@ -1298,7 +1527,9 @@
 "kcal": 45,
 "c": 10.4,
 "f": 0.2,
-"cup": 248
+"cup": 248,
+"fdc": 169098,
+"usda": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f121",
@@ -1308,7 +1539,9 @@
 "kcal": 46,
 "c": 11.3,
 "f": 0.1,
-"cup": 248
+"cup": 248,
+"fdc": 173933,
+"usda": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid"
 },
 {
 "id": "f122",
@@ -1320,61 +1553,73 @@
 "f": 0.1,
 "cup": 244,
 "piece": 113,
-"pieceName": "cup (4 oz)"
+"pieceName": "cup (4 oz)",
+"fdc": 171695,
+"usda": "Applesauce, canned, unsweetened, without added ascorbic acid (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f123",
 "name": "Peanut butter",
 "cat": "Nuts & snacks",
-"p": 25.1,
-"kcal": 588,
-"c": 20,
-"f": 50.4,
+"p": 22.2,
+"kcal": 598,
+"c": 22.3,
+"f": 51.4,
 "cup": 258,
 "piece": 16,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 174266,
+"usda": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f124",
 "name": "Peanuts, roasted",
 "cat": "Nuts & snacks",
 "p": 24.4,
-"kcal": 585,
+"kcal": 587,
 "c": 21.3,
 "f": 49.7,
-"cup": 146
+"cup": 146,
+"fdc": 174262,
+"usda": "Peanuts, all types, dry-roasted, with salt"
 },
 {
 "id": "f125",
 "name": "Almonds",
 "cat": "Nuts & snacks",
-"p": 21.2,
+"p": 21.1,
 "kcal": 579,
 "c": 21.6,
 "f": 49.9,
 "cup": 143,
 "piece": 1.2,
-"pieceName": "almond"
+"pieceName": "almond",
+"fdc": 170567,
+"usda": "Nuts, almonds"
 },
 {
 "id": "f126",
 "name": "Cashews",
 "cat": "Nuts & snacks",
-"p": 18.2,
-"kcal": 553,
-"c": 30.2,
-"f": 43.9,
-"cup": 137
+"p": 15.3,
+"kcal": 574,
+"c": 32.7,
+"f": 46.4,
+"cup": 137,
+"fdc": 169421,
+"usda": "Nuts, cashew nuts, dry roasted, with salt added"
 },
 {
 "id": "f127",
 "name": "Sunflower seeds",
 "cat": "Nuts & snacks",
-"p": 20.8,
-"kcal": 584,
-"c": 20,
-"f": 51.5,
-"cup": 140
+"p": 19.3,
+"kcal": 582,
+"c": 24.1,
+"f": 49.8,
+"cup": 140,
+"fdc": 169418,
+"usda": "Seeds, sunflower seed kernels, dry roasted, with salt added"
 },
 {
 "id": "f128",
@@ -1384,7 +1629,9 @@
 "kcal": 462,
 "c": 44.9,
 "f": 29.4,
-"cup": 150
+"cup": 150,
+"fdc": 167561,
+"usda": "Snacks, trail mix, regular"
 },
 {
 "id": "f129",
@@ -1396,7 +1643,9 @@
 "f": 55.5,
 "cup": 250,
 "piece": 16,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 168603,
+"usda": "Nuts, almond butter, plain, with salt added"
 },
 {
 "id": "f130",
@@ -1407,18 +1656,21 @@
 "c": 57.5,
 "f": 30.9,
 "piece": 19,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"usda": null
 },
 {
 "id": "f131",
 "name": "Jelly / jam",
 "cat": "Nuts & snacks",
 "p": 0.4,
-"kcal": 266,
-"c": 70,
+"kcal": 278,
+"c": 68.9,
 "f": 0.1,
 "piece": 20,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 169641,
+"usda": "Jams and preserves"
 },
 {
 "id": "f132",
@@ -1427,10 +1679,12 @@
 "p": 0.3,
 "kcal": 304,
 "c": 82.4,
-"f": 0,
+"f": 0.0,
 "cup": 339,
 "piece": 21,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 169640,
+"usda": "Honey"
 },
 {
 "id": "f133",
@@ -1441,49 +1695,58 @@
 "c": 40,
 "f": 11.0,
 "piece": 60,
-"pieceName": "bar"
+"pieceName": "bar",
+"usda": null
 },
 {
 "id": "f134",
 "name": "Granola bar",
 "cat": "Nuts & snacks",
-"p": 10.0,
+"p": 10.1,
 "kcal": 471,
-"c": 64,
-"f": 20.0,
+"c": 64.4,
+"f": 19.8,
 "piece": 24,
-"pieceName": "bar"
+"pieceName": "bar",
+"fdc": 167542,
+"usda": "Snacks, granola bars, hard, plain"
 },
 {
 "id": "f135",
 "name": "Potato chips",
 "cat": "Nuts & snacks",
-"p": 6.6,
-"kcal": 536,
-"c": 53,
-"f": 34.6,
-"cup": 20
+"p": 6.4,
+"kcal": 532,
+"c": 53.8,
+"f": 34.0,
+"cup": 20,
+"fdc": 169677,
+"usda": "Snacks, potato chips, plain, salted"
 },
 {
 "id": "f136",
 "name": "Tortilla chips",
 "cat": "Nuts & snacks",
-"p": 7.0,
-"kcal": 489,
-"c": 66,
-"f": 23.0,
-"cup": 26
+"p": 7.1,
+"kcal": 472,
+"c": 67.8,
+"f": 20.7,
+"cup": 26,
+"fdc": 167558,
+"usda": "Snacks, tortilla chips, plain, white corn, salted"
 },
 {
 "id": "f137",
 "name": "Chocolate chip cookie",
 "cat": "Nuts & snacks",
-"p": 5.0,
-"kcal": 488,
-"c": 64,
-"f": 24.0,
+"p": 5.1,
+"kcal": 492,
+"c": 65.4,
+"f": 24.7,
 "piece": 16,
-"pieceName": "cookie"
+"pieceName": "cookie",
+"fdc": 172716,
+"usda": "Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched"
 },
 {
 "id": "f138",
@@ -1494,42 +1757,50 @@
 "c": 45.9,
 "f": 42.6,
 "piece": 10,
-"pieceName": "square"
+"pieceName": "square",
+"fdc": 170273,
+"usda": "Chocolate, dark, 70-85% cacao solids"
 },
 {
 "id": "f139",
 "name": "Hummus",
 "cat": "Nuts & snacks",
-"p": 7.9,
-"kcal": 166,
-"c": 14.3,
-"f": 9.6,
+"p": 7.8,
+"kcal": 237,
+"c": 15.0,
+"f": 17.8,
 "cup": 246,
 "piece": 15,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 174289,
+"usda": "Hummus, commercial"
 },
 {
 "id": "f140",
 "name": "Olive oil",
 "cat": "Condiments",
-"p": 0,
+"p": 0.0,
 "kcal": 884,
-"c": 0,
-"f": 100,
+"c": 0.0,
+"f": 100.0,
 "cup": 216,
 "piece": 13.5,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 171413,
+"usda": "Oil, olive, salad or cooking"
 },
 {
 "id": "f141",
 "name": "Cooking oil spray",
 "cat": "Condiments",
-"p": 0,
-"kcal": 792,
-"c": 0,
-"f": 90,
+"p": 0.0,
+"kcal": 884,
+"c": 0.0,
+"f": 100.0,
 "piece": 0.3,
-"pieceName": "spray"
+"pieceName": "spray",
+"fdc": 172336,
+"usda": "Oil, canola"
 },
 {
 "id": "f142",
@@ -1538,10 +1809,12 @@
 "p": 1.0,
 "kcal": 680,
 "c": 0.6,
-"f": 75,
+"f": 74.8,
 "cup": 220,
 "piece": 14,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 171009,
+"usda": "Salad dressing, mayonnaise, regular"
 },
 {
 "id": "f143",
@@ -1553,7 +1826,9 @@
 "f": 0.1,
 "cup": 240,
 "piece": 17,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 168556,
+"usda": "Catsup"
 },
 {
 "id": "f144",
@@ -1565,7 +1840,9 @@
 "f": 0.6,
 "cup": 286,
 "piece": 17,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 174523,
+"usda": "Sauce, barbecue"
 },
 {
 "id": "f145",
@@ -1573,11 +1850,13 @@
 "cat": "Condiments",
 "p": 1.3,
 "kcal": 430,
-"c": 6,
+"c": 5.9,
 "f": 44.5,
 "cup": 240,
 "piece": 15,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 173592,
+"usda": "Salad dressing, ranch dressing, regular"
 },
 {
 "id": "f146",
@@ -1588,7 +1867,8 @@
 "c": 1.8,
 "f": 0.4,
 "piece": 5,
-"pieceName": "tsp"
+"pieceName": "tsp",
+"usda": null
 },
 {
 "id": "f147",
@@ -1599,31 +1879,36 @@
 "c": 23,
 "f": 40,
 "piece": 15,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"usda": null
 },
 {
 "id": "f148",
 "name": "Sugar",
 "cat": "Condiments",
-"p": 0,
+"p": 0.0,
 "kcal": 387,
-"c": 100,
-"f": 0,
+"c": 100.0,
+"f": 0.0,
 "cup": 200,
 "piece": 4,
-"pieceName": "tsp"
+"pieceName": "tsp",
+"fdc": 169655,
+"usda": "Sugars, granulated"
 },
 {
 "id": "f149",
 "name": "Maple syrup",
 "cat": "Condiments",
-"p": 0,
+"p": 0.0,
 "kcal": 260,
-"c": 67,
+"c": 67.0,
 "f": 0.1,
 "cup": 315,
 "piece": 20,
-"pieceName": "tbsp"
+"pieceName": "tbsp",
+"fdc": 169661,
+"usda": "Syrups, maple"
 },
 {
 "id": "f150",
@@ -1633,29 +1918,35 @@
 "kcal": 132,
 "c": 23.7,
 "f": 0.5,
-"cup": 172
+"cup": 172,
+"fdc": 173735,
+"usda": "Beans, black, mature seeds, cooked, boiled, without salt"
 },
 {
 "id": "f151",
 "name": "Refried beans, canned",
 "cat": "Other",
-"p": 5.5,
+"p": 5.0,
 "kcal": 90,
-"c": 15,
-"f": 1.2,
-"cup": 252
+"c": 13.6,
+"f": 2.0,
+"cup": 252,
+"fdc": 172438,
+"usda": "Refried beans, canned, traditional style"
 },
 {
 "id": "f152",
 "name": "Tuna, canned in water (drained)",
 "cat": "Other",
-"p": 25.5,
-"kcal": 116,
-"c": 0,
-"f": 0.8,
+"p": 19.4,
+"kcal": 86,
+"c": 0.0,
+"f": 1.0,
 "cup": 154,
 "piece": 142,
-"pieceName": "can (drained)"
+"pieceName": "can (drained)",
+"fdc": 173709,
+"usda": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)"
 },
 {
 "id": "f153",
@@ -1665,19 +1956,23 @@
 "kcal": 144,
 "c": 2.8,
 "f": 8.7,
-"cup": 252
+"cup": 252,
+"fdc": 172475,
+"usda": "Tofu, raw, firm, prepared with calcium sulfate"
 },
 {
 "id": "f154",
 "name": "Soda (cola)",
 "cat": "Drinks",
-"p": 0,
-"kcal": 41,
-"c": 10.6,
-"f": 0,
+"p": 0.0,
+"kcal": 42,
+"c": 10.4,
+"f": 0.2,
 "cup": 248,
 "piece": 368,
-"pieceName": "can"
+"pieceName": "can",
+"fdc": 174852,
+"usda": "Beverages, carbonated, cola, regular"
 },
 {
 "id": "f155",
@@ -1689,39 +1984,46 @@
 "f": 0,
 "cup": 240,
 "piece": 591,
-"pieceName": "bottle"
+"pieceName": "bottle",
+"usda": null
 },
 {
 "id": "f156",
 "name": "Water",
 "cat": "Drinks",
-"p": 0,
+"p": 0.0,
 "kcal": 0,
-"c": 0,
-"f": 0,
-"cup": 237
+"c": 0.0,
+"f": 0.0,
+"cup": 237,
+"fdc": 173647,
+"usda": "Beverages, water, tap, drinking"
 },
 {
 "id": "f157",
 "name": "Cheese pizza slice",
 "cat": "Prepared",
-"p": 11.4,
-"kcal": 266,
-"c": 33,
-"f": 10,
+"p": 10.4,
+"kcal": 268,
+"c": 29.0,
+"f": 12.3,
 "piece": 107,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 170317,
+"usda": "Pizza, cheese topping, regular crust, frozen, cooked"
 },
 {
 "id": "f158",
 "name": "Pepperoni pizza slice",
 "cat": "Prepared",
-"p": 12.0,
-"kcal": 298,
-"c": 33,
-"f": 13,
+"p": 14.4,
+"kcal": 274,
+"c": 24.7,
+"f": 13.1,
 "piece": 111,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 172096,
+"usda": "Pizza, pepperoni topping, regular crust, frozen, cooked"
 },
 {
 "id": "f159",
@@ -1732,18 +2034,21 @@
 "c": 25,
 "f": 9,
 "piece": 200,
-"pieceName": "burrito"
+"pieceName": "burrito",
+"usda": null
 },
 {
 "id": "f160",
 "name": "Cheeseburger (fast food)",
 "cat": "Prepared",
-"p": 15.0,
-"kcal": 263,
-"c": 26,
-"f": 12,
+"p": 16.5,
+"kcal": 308,
+"c": 28.0,
+"f": 14.7,
 "piece": 119,
-"pieceName": "burger"
+"pieceName": "burger",
+"fdc": 170690,
+"usda": "Fast foods, cheeseburger; single, regular patty; plain"
 },
 {
 "id": "f161",
@@ -1754,7 +2059,8 @@
 "c": 28,
 "f": 19,
 "piece": 120,
-"pieceName": "sandwich"
+"pieceName": "sandwich",
+"usda": null
 },
 {
 "id": "f162",
@@ -1765,7 +2071,8 @@
 "c": 44,
 "f": 14,
 "piece": 100,
-"pieceName": "sandwich"
+"pieceName": "sandwich",
+"usda": null
 },
 {
 "id": "f163",
@@ -1776,7 +2083,8 @@
 "c": 22,
 "f": 14,
 "piece": 180,
-"pieceName": "quesadilla"
+"pieceName": "quesadilla",
+"usda": null
 },
 {
 "id": "f164",
@@ -1785,8 +2093,10 @@
 "p": 10.0,
 "kcal": 149,
 "c": 1.6,
-"f": 11,
-"cup": 220
+"f": 11.0,
+"cup": 220,
+"fdc": 172187,
+"usda": "Egg, whole, cooked, scrambled"
 },
 {
 "id": "f165",
@@ -1794,20 +2104,24 @@
 "cat": "Prepared",
 "p": 7.7,
 "kcal": 229,
-"c": 25,
-"f": 11,
+"c": 25.0,
+"f": 10.8,
 "piece": 65,
-"pieceName": "slice"
+"pieceName": "slice",
+"fdc": 174998,
+"usda": "French toast, prepared from recipe, made with low fat (2%) milk"
 },
 {
 "id": "f166",
 "name": "Mashed potatoes",
 "cat": "Prepared",
-"p": 1.9,
+"p": 2.0,
 "kcal": 113,
-"c": 17,
+"c": 16.9,
 "f": 4.2,
-"cup": 210
+"cup": 210,
+"fdc": 170037,
+"usda": "Potatoes, mashed, home-prepared, whole milk and margarine added"
 }
 ]
 }

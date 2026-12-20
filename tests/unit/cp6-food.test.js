@@ -105,3 +105,8 @@ test('Open Food Facts product → per-serving item', () => {
   assert.equal(q.serving, '100 g'); assert.equal(q.cal, 380);
   assert.equal(fromOFF({ product_name: 'x', nutriments: {} }), null);
 });
+test('food list comes from the USDA SR Legacy download (most foods carry an FDC id)', () => {
+  const withId = foods.filter(f => f.fdc && f.usda);
+  assert.ok(withId.length >= 140, String(withId.length));
+  assert.equal(byName('Chicken breast, cooked (skinless)').fdc > 0, true);
+});
