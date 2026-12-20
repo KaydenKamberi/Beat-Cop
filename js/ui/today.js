@@ -77,3 +77,8 @@ hooks.streak = ctx => {
       h('div', { class: 'n ' + (r.current ? 'amber' : 'red') }, String(r.current)), h('div', { class: 'l' }, 'day streak')),
     h('div', { class: 'stat' }, h('div', { class: 'l' }, 'Best'), h('div', { class: 'n' }, String(r.best)), h('div', { class: 'l' }, 'days')));
 };
+
+// Review Board due banner on the home screen.
+import { reviewDue } from '../logic/ranks.js';
+hooks.banners.push(ctx => reviewDue(ctx.state, today()) ? h('button', { class: 'card alert row', id: 'review-banner', style: { width: '100%', textAlign: 'left', color: 'inherit', cursor: 'pointer' }, onclick: () => ctx.go('progress', { view: 'review' }) },
+  toCanvas(icon('review'), 2), h('div', { class: 'grow' }, h('h2', { style: { margin: 0, color: 'var(--red)' } }, 'Review Board due'), h('div', { class: 'small muted' }, 'Week 4: retest and go for your next rank.'))) : null);

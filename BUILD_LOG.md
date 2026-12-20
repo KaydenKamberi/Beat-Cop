@@ -10,6 +10,7 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 | 1 | Data and schedule | ✅ done |
 | 2 | Workouts | ✅ done |
 | 3 | Streak | ✅ done |
+| 4 | Review Board and ranks | ✅ done |
 
 ## Decisions
 
@@ -37,6 +38,11 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 
 - **Streak is computed, not counted.** The Case Record is recalculated from the workout log every time (walk every scheduled day from Dec 21 to today). Today's workout only breaks the record once the day is over. Best record is the highest ever seen (also stored, so a reset of old data can't lower it).
 - **Case Room at 0** shows the tier-1 room (one small stack), as the PRD says a broken streak resets the room to one small stack.
+
+- **Review Board timing.** Due in week 4 of every 4-week block (first: Jan 11–17, 2027), once per block; a red banner shows on Today. It can be taken any time from the Progress tab too. The Dec 19 diagnostic is preloaded as the baseline result.
+- **Mile requirements.** "1 mile with walk breaks" = mile finished (any way) or a run of 1+ mi; "1 mile without stopping" = the mile marked "without stopping" or a 1+ mi continuous run; "1.5 miles without stopping" = longest continuous run ≥ 1.5 mi.
+- **Promotion** goes through every rank whose requirements are all met (so a big jump can skip a rank); ranks never go down.
+- **60% rule** maps tests to exercises: push-ups → push slot, squats → squat, wall sit → wall sit, plank → plank (only while on the plank step), sit-ups → sit-ups, dead hang → dead hang. New target is capped at the top of the current range.
 
 ## Open problems
 
