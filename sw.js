@@ -1,5 +1,5 @@
 // Service worker: cache-first app shell so Beat Cop works offline.
-const VERSION = 'beatcop-6e1a293dd6';
+const VERSION = 'beatcop-8bd37c24c0';
 const SHELL = [
   './',
   'index.html',
@@ -16,8 +16,12 @@ const SHELL = [
   'js/logic/dates.js',
   'js/logic/schedule.js',
   'js/logic/store.js',
+  'js/logic/workouts.js',
   'js/ui/dom.js',
   'js/ui/settings.js',
+  'js/ui/sound.js',
+  'js/ui/today.js',
+  'js/ui/workout.js',
   'vendor/zxing.min.js',
 ];
 self.addEventListener('install', e => {
