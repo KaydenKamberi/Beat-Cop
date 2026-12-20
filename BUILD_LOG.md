@@ -11,6 +11,7 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 | 2 | Workouts | ✅ done |
 | 3 | Streak | ✅ done |
 | 4 | Review Board and ranks | ✅ done |
+| 5 | Art | ✅ done |
 
 ## Decisions
 
@@ -43,6 +44,11 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 - **Mile requirements.** "1 mile with walk breaks" = mile finished (any way) or a run of 1+ mi; "1 mile without stopping" = the mile marked "without stopping" or a 1+ mi continuous run; "1.5 miles without stopping" = longest continuous run ≥ 1.5 mi.
 - **Promotion** goes through every rank whose requirements are all met (so a big jump can skip a rank); ranks never go down.
 - **60% rule** maps tests to exercises: push-ups → push slot, squats → squat, wall sit → wall sit, plank → plank (only while on the plank step), sit-ups → sit-ups, dead hang → dead hang. New target is capped at the top of the current range.
+
+- **Art pipeline.** All art is drawn in code into a tiny pixel buffer (`js/art/pixel.js`) that only accepts the 7 PRD colors, then put on a canvas with `image-rendering: pixelated`. Sprites get an automatic shading pass (lit left edges, shadowed right edges) and a 1-px outline. Scenes are 180×120 logical pixels shown at 2× (fills a 360-px-wide phone card). A test reads back every canvas pixel and fails on any non-palette color.
+- **Blue light.** The PRD palette has no blue, so the patrol car's red-and-blue light alternates dark red and the palette's cold slate gray (`#5E626C`). Light cones are drawn by stepping pixels up the dark ramp (no new colors).
+- **Rookie** has no amber on the sprite (plain uniform, no badge); every higher rank has a badge glint.
+- **Gallery** of every sprite and icon: `tools/gallery.html` (screenshot in `screenshots/cp-5/gallery.png`).
 
 ## Open problems
 

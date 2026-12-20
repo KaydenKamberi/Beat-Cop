@@ -32,6 +32,18 @@ export class Pix {
       if ((M[(y + j) & 3][(x + i) & 3] + 0.5) / 16 < density) this.set(x + i, y + j, c);
     return this;
   }
+  // Light: shift pixels one step up the dark ramp (bg→panel→border→muted), dithered by density.
+  light(x, y, w, h, density = 1, warm = 0) {
+    const M = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+    const UP = { bg: 'panel', panel: 'border', border: 'muted' };
+    for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+      const X = x + i, Y = y + j, c = this.get(X, Y);
+      if (!c || !UP[c]) continue;
+      const m = (M[Y & 3][X & 3] + 0.5) / 16;
+      if (m < density) this.set(X, Y, (warm && m < warm && c !== 'bg') ? 'amber' : UP[c]);
+    }
+    return this;
+  }
   // Paste a grid of single-char codes ('.' = transparent)
   grid(x, y, lines) {
     lines.forEach((row, j) => [...row].forEach((ch, i) => { if (ch !== '.' && ch !== ' ') this.set(x + i, y + j, ch); }));

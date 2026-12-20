@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><link rel="stylesheet" href="../css/style.css"><style>body{padding:12px} .g{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end} figure{margin:0;text-align:center} figcaption{font:7px var(--pixel);color:var(--muted);margin-top:4px;text-transform:uppercase}</style></head><body>
+<h2>Sprites 64x64</h2><div class="g" id="s"></div>
+<h2>Icons 16x16</h2><div class="g" id="i"></div>
+<script type="module">
+import { SPRITES, RANKS, suspect } from '../js/art/sprites.js';
+import { icon, ICON_NAMES } from '../js/art/icons.js';
+import { toCanvas } from '../js/art/pixel.js';
+const fig = (c, t) => { const f = document.createElement('figure'); f.append(c); const cap = document.createElement('figcaption'); cap.textContent = t; f.append(cap); return f; };
+SPRITES.forEach((f, i) => document.getElementById('s').append(fig(toCanvas(f(), 2), RANKS[i])));
+document.getElementById('s').append(fig(toCanvas(suspect(), 2), 'Suspect'));
+ICON_NAMES.forEach(n => document.getElementById('i').append(fig(toCanvas(icon(n), 4), n)));
+window.done = true;
+</script></body></html>

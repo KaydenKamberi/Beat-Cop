@@ -82,3 +82,13 @@ hooks.streak = ctx => {
 import { reviewDue } from '../logic/ranks.js';
 hooks.banners.push(ctx => reviewDue(ctx.state, today()) ? h('button', { class: 'card alert row', id: 'review-banner', style: { width: '100%', textAlign: 'left', color: 'inherit', cursor: 'pointer' }, onclick: () => ctx.go('progress', { view: 'review' }) },
   toCanvas(icon('review'), 2), h('div', { class: 'grow' }, h('h2', { style: { margin: 0, color: 'var(--red)' } }, 'Review Board due'), h('div', { class: 'small muted' }, 'Week 4: retest and go for your next rank.'))) : null);
+
+// Rank scene on the home screen (PRD 4.3).
+import { sceneFor, W as SW, H as SH } from '../art/scenes.js';
+import { animCanvas } from './anim.js';
+import { RANKS } from '../art/sprites.js';
+hooks.scene = ctx => {
+  const frame = sceneFor(ctx.state.rank);
+  return h('div', { class: 'scene', id: 'home-scene', 'data-rank': ctx.state.rank, style: { marginTop: '12px' } },
+    animCanvas(SW, SH, frame), h('div', { class: 'caption' }, RANKS[ctx.state.rank]));
+};

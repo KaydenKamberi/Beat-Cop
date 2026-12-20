@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><style>canvas{image-rendering:pixelated;margin:4px}</style></head><body style="background:#000;margin:0">
+<script type="module">
+import { sceneFor } from '../js/art/scenes.js';
+import { toCanvas } from '../js/art/pixel.js';
+const q = new URLSearchParams(location.search); const t = +(q.get('t') || 0);
+for (let r = 0; r < 4; r++) document.body.append(toCanvas(sceneFor(r)(t), 4));
+window.done = true;
+</script></body></html>
