@@ -39,7 +39,7 @@ test('service worker installs and the app opens offline', async () => {
 });
 
 test('palette, pixel font and five tabs switch screens', async () => {
-  const page = await newPage(env, { storage: null });
+  const page = await newPage(env, { storage: { onboarded: true } });
   await page.go();
   await page.waitForSelector('#tabs button');
   const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);

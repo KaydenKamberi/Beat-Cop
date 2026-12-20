@@ -8,7 +8,7 @@ before(async () => { env = await setup(); });
 after(async () => { await env.close(); });
 
 test('settings persist across reload (localStorage)', async () => {
-  const page = await newPage(env, { storage: null, today: '2026-12-21' });
+  const page = await newPage(env, { storage: { onboarded: true }, today: '2026-12-21' });
   await page.go();
   await page.click('#tabs button[data-tab=settings]');
   await page.click('label.toggle:has(#set-pullup)');
@@ -24,7 +24,7 @@ test('settings persist across reload (localStorage)', async () => {
 });
 
 test('export then import restores identical data', async () => {
-  const page = await newPage(env, { storage: null, today: '2026-12-21' });
+  const page = await newPage(env, { storage: { onboarded: true }, today: '2026-12-21' });
   await page.go();
   await page.evaluate(() => { const c = window.__beatcop; c.state.workouts['2026-12-21'] = { type: 'A', closed: true }; c.state.profile.weightLb = 161; c.save(); });
   const before = await page.evaluate(() => localStorage.getItem('beatcop.v1'));

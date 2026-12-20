@@ -1,5 +1,5 @@
 // Service worker: cache-first app shell so Beat Cop works offline.
-const VERSION = 'beatcop-2344d2aeb7';
+const VERSION = 'beatcop-a755a27b99';
 const SHELL = [
   './',
   'index.html',
@@ -29,6 +29,7 @@ const SHELL = [
   'js/ui/chart.js',
   'js/ui/dom.js',
   'js/ui/food.js',
+  'js/ui/onboarding.js',
   'js/ui/physical.js',
   'js/ui/progress.js',
   'js/ui/scanner.js',

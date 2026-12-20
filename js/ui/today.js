@@ -92,3 +92,10 @@ hooks.scene = ctx => {
   return h('div', { class: 'scene', id: 'home-scene', 'data-rank': ctx.state.rank, style: { marginTop: '12px' } },
     animCanvas(SW, SH, frame), h('div', { class: 'caption' }, RANKS[ctx.state.rank]));
 };
+
+// PRD 6.10: pull-up bar switch also available from the home screen.
+import { setPullupBar } from '../logic/store.js';
+import { toast } from './dom.js';
+hooks.banners.push(ctx => ctx.state.settings.pullupBar ? null : h('button', { class: 'btn block ghost', id: 'home-pullup', style: { margin: '10px 0' }, onclick: () => {
+  setPullupBar(ctx.state, true, today()); ctx.save(); toast('Pull-up block added from the next strength day'); ctx.render();
+} }, 'I have a pull-up bar now'));
