@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><style>canvas{image-rendering:pixelated}</style></head><body style="background:#12141A;margin:0">
+<div id="out" style="display:flex;flex-wrap:wrap;gap:8px;padding:8px"></div>
+<script type="module">
+import * as S from '../js/art/sprites.js';
+import { toCanvas } from '../js/art/pixel.js';
+const q = new URLSearchParams(location.search);
+const out = document.getElementById('out');
+const mod = await import(q.get('mod') || '../js/art/sprites.js');
+for (const name of (q.get('fn') || 'rookie,cop,detective,homicide,suspect').split(',')) {
+  const pix = mod[name](...JSON.parse(q.get('args') || '[]'));
+  out.append(toCanvas(pix, +(q.get('scale') || 5)));
+}
+window.done = true;
+</script></body></html>

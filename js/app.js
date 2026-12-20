@@ -5,6 +5,7 @@ import { load, save, KEY } from './logic/store.js';
 import { setToday } from './logic/dates.js';
 import * as settings from './ui/settings.js';
 import * as todayScreen from './ui/today.js';
+import * as caseroom from './ui/caseroom.js';
 
 // ?today=YYYY-MM-DD pretends it is that date (used by tests).
 const q = new URLSearchParams(location.search);
@@ -12,7 +13,7 @@ if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('today') || '')) setToday(q.get('today'));
 
 const placeholder = name => ({ render(el) { el.append(h('h1', {}, name), h('div', { class: 'card' }, h('p', {}, 'Case file under construction.'))); } });
 const SCREENS = {
-  today: todayScreen, caseroom: placeholder('Case Room'), food: placeholder('Food'),
+  today: todayScreen, caseroom, food: placeholder('Food'),
   progress: placeholder('Progress'), settings,
 };
 const TABS = [

@@ -141,7 +141,7 @@ label.field > span { display: block; font: 8px var(--pixel); color: var(--muted)
 .recipe-card ol { padding-left: 20px; margin: 6px 0; font-size: 13px; }
 .kv { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
 .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
-.cal-grid div { aspect-ratio: 1; white-space: pre; text-align: center; line-height: 1.8; border: 1px solid var(--border); display: grid; place-items: center; font: 8px var(--pixel); color: var(--muted); }
+.cal-grid div { height: 34px; white-space: pre; text-align: center; line-height: 1.8; border: 1px solid var(--border); display: grid; place-items: center; font: 8px var(--pixel); color: var(--muted); }
 .cal-grid .done { background: var(--amber); color: var(--bg); border-color: var(--amber); }
 .cal-grid .miss { border-color: var(--red); color: var(--red); }
 .cal-grid .rest { opacity: .45; }

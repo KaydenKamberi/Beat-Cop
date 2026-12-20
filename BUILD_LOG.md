@@ -9,6 +9,7 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 | 0 | Shell | ✅ done |
 | 1 | Data and schedule | ✅ done |
 | 2 | Workouts | ✅ done |
+| 3 | Streak | ✅ done |
 
 ## Decisions
 
@@ -33,6 +34,9 @@ Source of truth: `PRD.md`. Checks: `npm test` (unit, Node test runner) and `npm 
 - **Run plan**: weeks 1–2 run 3/walk 1 ×4, weeks 3–4 run 5/walk 1 ×3, week 5 on a continuous mile, +0.25 mi every 2 weeks to 2 mi (week 13), then from week 15 a timed mile is added. Light week = one fewer interval round.
 - **Closing a case** needs every set marked (use the edit to log fewer reps). The 90-second rest timer starts after each set (not after the warm-up or a continuous run); it has +30s and Skip.
 - **Sound** is synthesized with Web Audio (no audio files).
+
+- **Streak is computed, not counted.** The Case Record is recalculated from the workout log every time (walk every scheduled day from Dec 21 to today). Today's workout only breaks the record once the day is over. Best record is the highest ever seen (also stored, so a reset of old data can't lower it).
+- **Case Room at 0** shows the tier-1 room (one small stack), as the PRD says a broken streak resets the room to one small stack.
 
 ## Open problems
 

@@ -66,3 +66,14 @@ export function render(el, ctx, opts) {
   if (hooks.food) el.append(hooks.food(ctx));
 }
 function addDaysLocal(s, n) { const x = new Date(s + 'T12:00'); x.setDate(x.getDate() + n); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; }
+
+// Streak strip on the home screen (Case Record + best).
+import { streakOf } from './caseroom.js';
+hooks.streak = ctx => {
+  const r = streakOf(ctx.state);
+  return h('div', { class: 'grid2', id: 'home-streak', style: { marginTop: '10px' } },
+    h('button', { class: 'stat', style: { cursor: 'pointer', color: 'inherit' }, onclick: () => ctx.go('caseroom') },
+      h('div', { class: 'row', style: { justifyContent: 'center', gap: '6px' } }, toCanvas(icon('streak'), 1), h('span', { class: 'l' }, 'Case Record')),
+      h('div', { class: 'n ' + (r.current ? 'amber' : 'red') }, String(r.current)), h('div', { class: 'l' }, 'day streak')),
+    h('div', { class: 'stat' }, h('div', { class: 'l' }, 'Best'), h('div', { class: 'n' }, String(r.best)), h('div', { class: 'l' }, 'days')));
+};
