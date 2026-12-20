@@ -1,0 +1,13 @@
+{
+  "name": "beat-cop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Detective-noir pixel-art workout app (PWA). No build step.",
+  "scripts": {
+    "test": "node --test 'tests/unit/*.test.js'",
+    "e2e": "node --test --test-concurrency=1 'tests/e2e/*.test.js'",
+    "check": "npm test && npm run e2e",
+    "serve": "node tests/serve.js"
+  }
+}
