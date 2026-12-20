@@ -2,8 +2,7 @@
 
 **Link: https://kaydenkamberi.github.io/Beat-Cop/**
 
-> **One-time setup first (2 minutes, on a computer or phone browser):** GitHub Pages isn't turned on for the repo yet, so the link shows "404" until you do this.
-> Go to **github.com/KaydenKamberi/Beat-Cop → Settings → Pages**. Under "Build and deployment", set **Source: Deploy from a branch**, **Branch: `main`**, folder **`/ (root)`**, and press **Save**. Wait 1–2 minutes, then open the link.
+> GitHub Pages is on and the site is live (checked Dec 20: loads, installs its offline cache, works with no connection).
 
 Try each box. If something's off, send a report: what you tried, what happened, what you expected (screenshots help).
 
